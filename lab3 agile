@@ -1,0 +1,3 @@
+echo "Hello Lab 3" > README.md
+git add .
+git commit -m "Initial commit"
